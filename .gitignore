@@ -40,3 +40,6 @@ logs/
 .idea/
 .vscode/
 *.swp
+
+# career-ops generated reports
+career-ops/output/
